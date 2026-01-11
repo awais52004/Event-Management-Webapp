@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Horizon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Event Horizon</h1>
+</header>
+
+<main>
+    <!-- Search Bar -->
+    <input type="text" id="search" placeholder="Search events by name or date...">
+
+    <!-- Event List -->
+    <section id="event-list"></section>
+
+    <!-- Add Event Form -->
+    <section class="form-section">
+        <h2>Add New Event</h2>
+
+        <div id="warning"></div>
+
+        <form id="event-form">
+            <input type="text" id="event-name" placeholder="Event Name">
+            <input type="date" id="event-date">
+            <textarea id="event-description" placeholder="Event Description"></textarea>
+            <button type="submit">Add Event</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Created by Muhammad Awais © <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
